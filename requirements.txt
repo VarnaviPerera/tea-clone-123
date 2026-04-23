@@ -1,0 +1,14 @@
+opencv-python
+numpy
+Pillow
+scikit-image
+torch
+torchvision
+mlflow
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+tqdm
+optuna
